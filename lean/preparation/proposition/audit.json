@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The cutoff excludes order six, which the proof reaches when both exceptional crossing cuts exist.",
+      "clause": "source-claim",
+      "conclusion": "Both reductions are simple and three-edge-connected and each has at most three shortcuts including a route using the specified edge.",
+      "definitions": "The edge identity model describes the adjacent edges and counts shortcut paths separately.",
+      "dependencies": "The route certificate retains precise deleted edges and the images of retained vertices. Connectivity is tested by finite edge deletion.",
+      "hypotheses": "The input is simple, cubic, essentially four-edge-connected, and has order at least eight.",
+      "nonvacuity": "The cube gives an essentially four-edge-connected example of order eight, and a valid reduction has order four.",
+      "quantifiers": "For every specified edge there is a partition of the four neighboring edges into two choices, and each choice has a valid reduction.",
+      "scope_and_credit": "Chu and Fujita prove Lemma 4.2 directly and cite Legault's earlier reduction argument as background.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "09908ff363dfd48610043902e31f1e11d3387babbcc0e2a8aaa908308df1fd70",
+  "repository": "lean4human/L4H-20261214-061859-2BDB-CubicPairReductionsAtAnEdge",
+  "reviewer_operation": "site-review-Ev8tEt799XxsetC9WXTZHuBSh2ZYuWQpqPqbybwiRDQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "For every specified edge there is a partition of the four neighboring edges into two choices, and each choice has a valid reduction. The edge identity model describes the adjacent edges and counts shortcut paths separately. The input is simple, cubic, essentially four-edge-connected, and has order at least eight. Both reductions are simple and three-edge-connected and each has at most three shortcuts including a route using the specified edge. The cutoff excludes order six, which the proof reaches when both exceptional crossing cuts exist. The cube gives an essentially four-edge-connected example of order eight, and a valid reduction has order four.",
+  "source_digest": "ebcd1b8abccfef5c0537d24ccda912e20654ee82aca7c21d54cccfcb6266a289",
+  "target_id": "proposition"
+}
