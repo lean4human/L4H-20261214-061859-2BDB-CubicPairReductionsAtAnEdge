@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-061859-2BDB-CubicPairReductionsAtAnEdge",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "1629329f72bef531efadb32156dcc9376e292e32a76bd4f152b316c2c1370ce6",
+      "source": {
+        "revision": "72b17091ec0dfed27c8a73127e6f702da001e3d4",
+        "path": "README.md",
+        "sha256": "ebcd1b8abccfef5c0537d24ccda912e20654ee82aca7c21d54cccfcb6266a289",
+        "authors": [
+          "Hojin Chu",
+          "Shinya Fujita"
+        ],
+        "locator": "Page 8, Lemma 4.2",
+        "prior_credit": "Chu and Fujita give this formulation of the adjacent-pair reduction from Legault."
+      },
+      "reading": {
+        "en": {
+          "statement": "In an essentially four-edge-connected cubic graph on at least eight vertices, the four edges adjacent to any edge split into two matchings. Either reduction remains simple and three-edge-connected and produces at most three shortcuts. Some shortcut runs through the specified edge in each reduction.",
+          "title": "Cubic reductions through adjacent edge pairs",
+          "value": "This result supplies the precise graph-theoretic assertion stated in lemma 4.2."
+        },
+        "zh": {
+          "statement": "在至少八个顶点的本质四边连通三正则图中，与任一指定边相邻的四条边能分为两个匹配。按任一匹配缩减，所得图仍简单且三边连通，至多出现三条捷径，其中至少一条对应包含指定边的路径。",
+          "title": "用相邻边的配对缩减三正则图",
+          "value": "该条核对原文给出的图论结论及其量词。"
+        }
+      }
+    }
+  }
 }
